@@ -5,7 +5,7 @@ em interfaces responsivas com React, JavaScript e Tailwind CSS.
 
 **Stack:** React · JavaScript · HTML · CSS · Tailwind · Bootstrap · Sass · Git · Figma
 
-📚 Estudando SQL e aprofundando JavaScript
+📚 Estudando: SQL & TypeScript
 
 [Portfólio](https://juliafcastro.github.io/Portfolio) ·
 [LinkedIn](https://linkedin.com/in/juliafcastro) ·

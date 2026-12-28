@@ -1,0 +1,32 @@
+name: Gerar moonwalk
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 4 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Gerar animação
+        uses: macu-dev/moonwalker-contributions@main
+        with:
+          github_username: juliafcastro
+
+      - name: Salvar imagens
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f assets/contributions-moonwalk.gif assets/contributions-moonwalk.png
+          if git diff --cached --quiet; then
+            echo "As imagens já estão atualizadas."
+            exit 0
+          fi
+          git commit -m "chore: atualizar animação de contribuição"
+          git push

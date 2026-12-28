@@ -17,7 +17,8 @@ jobs:
       - name: Gerar animação
         uses: macu-dev/moonwalker-contributions@main
         with:
-          github_username: juliafcastro
+          github_user: juliafcastro
+
 
       - name: Salvar imagens
         run: |
